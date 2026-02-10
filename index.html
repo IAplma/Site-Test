@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Analyse Boursière</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <nav>
+            <div class="logo">StockMetrics</div>
+            <ul class="nav-links">
+                <li><a href="#">Tableau de bord</a></li>
+                <li><a href="#">Marchés</a></li>
+                <li><a href="#">Portefeuille</a></li>
+            </ul>
+            <div class="user-profile">
+                <input type="text" placeholder="Rechercher un actif...">
+                <button>Profil</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+        
+        <section class="market-overview">
+            <div class="ticker-item"><span>CAC 40</span> 7 542.10 <span class="trend-up">+0.45%</span></div>
+            <div class="ticker-item"><span>NASDAQ</span> 16 274.95 <span class="trend-down">-0.12%</span></div>
+            <div class="ticker-item"><span>S&P 500</span> 5 130.20 <span class="trend-up">+0.22%</span></div>
+            <div class="ticker-item"><span>EUR/USD</span> 1.0845 <span class="trend-neutral">0.00%</span></div>
+        </section>
+
+        <div class="main-grid">
+            
+            <section class="chart-section">
+                <header class="chart-header">
+                    <h2>Analyse de l'actif : AAPL (Apple Inc.)</h2>
+                    <div class="timeframe-selector">
+                        <button>1H</button>
+                        <button class="active">1J</button>
+                        <button>1S</button>
+                        <button>1M</button>
+                    </div>
+                </header>
+                <div class="chart-placeholder">
+                    <!-- Le canvas du graphique sera inséré ici par script.js -->
+                    <div id="canvas-container"></div>
+                    <div id="cours-actuel" style="margin-top:10px;font-weight:bold;font-size:1.1em;">Cours actuel : <span id="valeur-cours">-</span></div>
+                </div>
+            </section>
+
+            <aside class="stats-sidebar">
+                <h3>Indicateurs Clés</h3>
+                <table class="stats-table">
+                    <tr>
+                        <td>Ouverture</td>
+                        <td class="value">185.20</td>
+                    </tr>
+                    <tr>
+                        <td>Haut (Jour)</td>
+                        <td class="value">187.50</td>
+                    </tr>
+                    <tr>
+                        <td>Bas (Jour)</td>
+                        <td class="value">184.10</td>
+                    </tr>
+                    <tr>
+                        <td>Volume</td>
+                        <td class="value">52.4M</td>
+                    </tr>
+                    <tr>
+                        <td>RSI (14)</td>
+                        <td class="value-alert">68.4</td>
+                    </tr>
+                </table>
+
+                <h3>Flux d'actualités</h3>
+                <ul class="news-list">
+                    <li>
+                        <span class="news-time">10:45</span>
+                        <p>Analyse : Pourquoi le secteur tech rebondit ce matin.</p>
+                    </li>
+                    <li>
+                        <span class="news-time">09:15</span>
+                        <p>Fed : Prochaine décision sur les taux attendue.</p>
+                    </li>
+                </ul>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 StockMetrics - Données en temps réel différées de 15 min.</p>
+    </footer>
+
+</body>
+</html>
